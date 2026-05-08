@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    /* Высота всего сайта */
+    min-height: 228vh; 
+}
+
+.container {
+    display: grid;
+    grid-template-areas: 
+        "header header header"
+        "menu menu menu"
+        "left content right"
+        "footer footer footer";
+    
+    grid-template-columns: 500px 1fr 500px;
+    
+    grid-template-rows: 40vh 24vh 124vh 40vh; 
+}
+
+/* В блоках только цвет и grid-area */
+
+.header {
+    grid-area: header;
+    background-color: #2c3e50;
+    color: white;
+}
+
+.menu {
+    grid-area: menu;
+    background-color: #34495e;
+    color: white;
+}
+
+.sidebar-left {
+    grid-area: left;
+    background-color: #7f8c8d;
+    color: white;
+}
+
+.content {
+    grid-area: content;
+    background-color: #ecf0f1;
+    color: black;
+}
+
+.sidebar-right {
+    grid-area: right;
+    background-color: #7f8c8d;
+    color: white;
+}
+
+.footer {
+    grid-area: footer;
+    background-color: #95a5a6;
+    color: white;
+}
